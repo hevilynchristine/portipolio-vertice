@@ -409,28 +409,79 @@ body {
 }
 
 
+
 @media (max-width: 900px) {
     .portfolio-grid {
         grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .portfolio-grid {
-        grid-template-columns: 1fr;
-        max-width: 400px;
-    }
-
-    .portfolio-header h1 {
-        font-size: 2.3rem;
-    }
-
-    .portfolio-card {
-        height: 390px;
+        gap: 20px;
     }
 
     .top-right,
     .bottom-left {
-        width: 220px;
+        width: 280px;
     }
 }
+
+@media (max-width: 600px) {
+    .portfolio-section {
+        padding: 35px 15px;
+    }
+
+    .portfolio-header {
+        margin-bottom: 30px;
+    }
+
+    .portfolio-header h1 {
+        font-size: 2rem;
+    }
+
+    .home-icon {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        max-width: 380px;
+    }
+
+    .portfolio-card {
+        height: 390px;
+        width: 100%;
+    }
+
+    .card-image {
+        height: 210px;
+    }
+
+    .card-content {
+        padding: 15px;
+    }
+
+    .card-content h2 {
+        font-size: 1.15rem;
+    }
+
+    .card-back {
+        padding: 15px;
+    }
+
+    .card-back h2 {
+        font-size: 1rem;
+    }
+
+    .back-description {
+        font-size: 0.8rem;
+    }
+
+    .back-section p {
+        font-size: 0.8rem;
+    }
+
+    .top-right,
+    .bottom-left {
+        width: 180px;
+    }
+}
+
